@@ -1,0 +1,21 @@
+{
+    "name": "backend/composerexercise",
+    "description": "Demo projekt",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Backend\\Composerexercise\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Miki Miks"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "fakerphp/faker": "^1.24",
+        "nesbot/carbon": "^3.11"
+    }
+}
